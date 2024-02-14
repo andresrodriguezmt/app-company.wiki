@@ -2,8 +2,8 @@
 
 ---------
 
-
-| dato |
-|--|
-|1|
-|2|
+| Integrantes |  Correo  |   Rol| 
+| ------------- | ------------- | ------------- | 
+| Andres Felipe Rodriguez Ramirez | 
+| Luis Alexander Uribe Cano|
+| Asesor | 
