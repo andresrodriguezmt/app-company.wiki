@@ -6,4 +6,4 @@
 | ------------- | ------------- | ------------- | 
 | Andres Felipe Rodriguez Ramirez | 
 | Luis Alexander Uribe Cano|
-| Asesor | 
+| Vinni | 
