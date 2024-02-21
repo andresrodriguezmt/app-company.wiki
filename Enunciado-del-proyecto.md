@@ -7,8 +7,6 @@ otra en la zona sur y la última en el aeropuerto. Los clientes pueden solicitar
 un tiempo mínimo de 1 hora, y puede solicitar servicio de caja, asesoria, obtener nuevos
 productos.
 
-Diseñado por Giovanni Briceño (vinni)
-
 En cada sede se cuenta con 3 cajeros para transacciones caja y 3 para cada uno de los
 demás servicios.
 Es importante comentar que el horario de las sucursales es 8:00 am hasta las 4:00 pm.
