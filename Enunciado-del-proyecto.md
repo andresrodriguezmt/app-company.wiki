@@ -13,5 +13,5 @@ Cada empleado en atención debe cerrar la cita, para que se asigne un nuevo clie
 
 Se desea tener un reporte del servicio más utilizado por la sede. 
 
-El tiempo promedio de las atenciones por servicio por sede. 
+El tiempo promedio de las atenciones por servicio en cada sede. 
 Identificar el empleado que más citas atiende y el que menos; identificando el servicio prestado.
