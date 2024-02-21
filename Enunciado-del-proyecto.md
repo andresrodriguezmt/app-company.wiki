@@ -12,7 +12,7 @@ demás servicios.
 Es importante comentar que el horario de las sucursales es 8:00 am hasta las 4:00 pm.
 Cada atención en promedio durá como máximo 30 minutos, hay que buscar asignar los
 turnos con respecto a la diponibilidad de cada empleado en cada sucursal .
-Al asignar un turno se envia un correo para verificar la información de la cita.
+Al asignar un turno se envia un correo para confirmar la información de la cita.
 Cada empleado en atención debe cerrar la cita, para que se asigne un nuevo cliente de los
 que estan en sala, se dará un tiempo de espera de 3 minutos de lo contrario se cerrará
 automaticamente para asignar una nueva cita disponible.
