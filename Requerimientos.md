@@ -3,7 +3,7 @@
 | RQ-01 | Los clientes pueden agendar citas en cualquiera de las sedes que el banco posee y el servicio a solicitar, teniendo en cuenta que para cada agendamiento se cuenta con un tiempo mínimo de 1 hora y que debe ser en el horario de apertura que la sucursal posee (8:00 am a 4:00 pm). | @Cliente | Eddie | 
 | RQ-02 | Asignar un cliente que esté en espera, a un empleado que ya ha cerrado su cita actual para que el mismo haga el llamado en sala y proceder con la atención de solicitud del cliente. |  |  | 
 | RQ-03 | Enviar un correo electrónico al cliente para confirmar la información de la cita. |  |  |  
-| RQ-04 | Cerrar la cita al momento que se termina, teniendo en cuenta que la acción la realizará el empleado a cargo. |  |  |  
+| RQ-04 | Cerrar la cita al momento que se termina, teniendo en cuenta que la acción la realizará el empleado a cargo. | @Empleado | Stimpy |  
 | RQ-05 | Cerrar automáticamente la cita en el momento que el sistema espere 3 minutos para posterior a esto asignarla a un cliente que se encuentra en la sala de espera. |  |  |  
 | RQ-06 | Realizar un reporte del servicio que más ha sido utilizado por parte de los clientes, teniendo en cuenta que se efectuará una para cada sucursal del banco. |  |  |  
 | RQ-07 | Realizar un reporte del tiempo promedio de las atenciones por servicio que cada una de las sedes posee. |  |  |  
