@@ -1,6 +1,6 @@
 | Código |  Descripción  | Rol | Usuario Funcional |
 | ------------- | ------------- | ------------- |  ------------- |
-| RQ-01 | Los clientes pueden agendar citas en cualquiera de las sedes que el banco posee y el servicio a solicitar, teniendo en cuenta que para cada agendamiento se cuenta con un tiempo mínimo de 1 hora y que debe ser en el horario de apertura que la sucursal posee (8:00 am a 4:00 pm). | @Cliente | Eddie | 
+| RQ-01 | Los clientes pueden agendar citas en cualquiera de las sedes que el banco posee y el servicio a solicitar, teniendo en cuenta que cada agendamiento se debe realizar con un tiempo mínimo de 1 hora de anticipación a la de la cita finalmente este agendamiento debe ser en el horario de apertura que la sucursal posee (8:00 am a 4:00 pm). | @Cliente | Eddie | 
 | RQ-02 | Asignar un cliente que esté en espera, a un empleado que ya ha cerrado su cita actual para que el mismo haga el llamado en sala y proceder con la atención de solicitud del cliente. | @Sistema |  | 
 | RQ-03 | Enviar un correo electrónico al cliente para confirmar la información de la cita. | @Sistema |  |  
 | RQ-04 | Cerrar la cita al momento que se termina, teniendo en cuenta que la acción la realizará el empleado a cargo. | @Empleado | Stimpy |  
