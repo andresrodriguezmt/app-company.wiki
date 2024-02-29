@@ -1,3 +1,4 @@
 ---------
 
-|Código | Nombre corto caso | Prioridad|
+| Código | Nombre corto caso | Prioridad |
+| ------ | ------------------ | ---------- |
