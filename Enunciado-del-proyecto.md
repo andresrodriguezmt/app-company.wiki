@@ -1,4 +1,4 @@
-#### EMPRESA ENTIDAD BANCARIA - CITAS
+## EMPRESA ENTIDAD BANCARIA - CITAS
 
 El Banco DINER ha ingresado como nueva entidad en la ciudad y quiere implementar un sistema que le permita al cliente generar una cita para brindar a sus clientes servicios. Actualmente cuenta con 4 sedes en la ciudad, una en la zona centro, otra en la zona norte, otra en la zona sur y la última en el aeropuerto. Los clientes pueden solicitar una cita con un tiempo mínimo de 1 hora, y pueden solicitar servicio de caja, asesoría, y obtener nuevos productos.
 
