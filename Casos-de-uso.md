@@ -2,7 +2,7 @@
 
 | Código | Nombre corto caso | Prioridad |
 | ------ | ------------------ | ---------- |
-| [CU01](CU01- -Agendar-citas-de-los-cliente) | Agendar citas de los clientes| |
+| [CU01](CU01-Agendar-citas-de-los-cliente) | Agendar citas de los clientes| |
 | [CU02](CU02) | Realizar restricción de tiempo min en agendamiento| |
 | [CU03](CU03) | Crear disponibilidad empleado | |
 | [CU04](CU04) | Eliminar fechas y horas de la disponibilidad | |
