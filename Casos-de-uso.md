@@ -3,16 +3,14 @@
 | Código | Nombre corto caso | Prioridad |
 | ------ | ------------------ | ---------- |
 | [CU01](CU01) | Agendar citas clientes| |
-| [CU02](CU02) | Seleccionar servicio| |
-| [CU03](CU03) | Realizar restricción de tiempo min en agendamiento| |
-| [CU04](CU04) | Crear disponibilidad empleado | |
-| [CU05](CU05) | Seleccionar una disponibilidad de cita | |
-| [CU06](CU06) | Eliminar fechas y horas de la disponibilidad | |
-| [CU07](CU07) | Enviar correo electrónico al cliente| |
-| [CU08](CU08) | Cerrar cita al momento de finalizar atención | |
-| [CU09](CU09) | Cerrar automáticamente una cita | |
-| [CU10](CU10) | Realizar un llamado en sala al cliente | |
-| [CU11](CU11) | Enviar correo electrónico de advertencia al cliente | |
+| [CU02](CU02) | Realizar restricción de tiempo min en agendamiento| |
+| [CU03](CU03) | Crear disponibilidad empleado | |
+| [CU04](CU04) | Eliminar fechas y horas de la disponibilidad | |
+| [CU05](CU07) | Enviar correo electrónico al cliente| |
+| [CU06](CU08) | Cerrar cita al momento de finalizar atención | |
+| [CU07](CU09) | Cerrar automáticamente una cita | |
+| [CU08](CU10) | Realizar un llamado en sala al cliente | |
+| [CU09](CU11) | Enviar correo electrónico de advertencia al cliente | |
 | [CU12](CU12) | Cambiar el estado de empleado | |
 | [CU13](CU13) | Cambiar el estado de cliente | |
 | [CU14](CU14) | Cambiar estado de cita | |
