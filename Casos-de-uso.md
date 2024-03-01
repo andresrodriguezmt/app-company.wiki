@@ -10,7 +10,7 @@
 | [CU06](CU08) | Cerrar cita al momento de finalizar atención | |
 | [CU07](CU09) | Cerrar automáticamente una cita | |
 | [CU08](CU10) | Realizar un llamado en sala al cliente | |
-| [CU09](CU11) | Enviar correo electrónico de advertencia al cliente | |
+| [CU09](CU09 Enviar correo electrónico de advertencia al cliente) | Enviar correo electrónico de advertencia al cliente | |
 | [CU12](CU12) | Cambiar el estado de empleado | |
 | [CU13](CU13) | Cambiar el estado de cliente | |
 | [CU14](CU14) | Cambiar estado de cita | |
