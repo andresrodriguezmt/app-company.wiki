@@ -11,13 +11,13 @@
 | [CU07](CU09) | Cerrar automáticamente una cita | |
 | [CU08](CU10) | Realizar un llamado en sala al cliente | |
 | [CU09](CU09-Enviar-correo-electrónico-de-advertencia-al-cliente) | Enviar correo electrónico de advertencia al cliente | |
-| [CU12](CU12) | Cambiar el estado de empleado | |
-| [CU13](CU13) | Cambiar el estado de cliente | |
-| [CU14](CU14) | Cambiar estado de cita | |
-| [CU15](CU15) | Guardar información de las citas en el historial de clientes | |
-| [CU16](CU16) | Eliminar información de citas | |
-| [CU17](CU17) | Asignar cliente de sala a un empleado | |
-| [CU18](CU18) | Realizar reporte de servicio más usado | |
-| [CU19](CU19) | Realizar reporte de tiempo promedio de atención | |
-| [CU20](CU20) | Realizar reporte de empleado con más clientes atendidos | |
-| [CU21](CU21) | Realizar reporte de empleado con menos clientes atendidos | |
+| [CU10](CU12) | Cambiar el estado de empleado | |
+| [CU11](CU13) | Cambiar el estado de cliente | |
+| [CU12](CU14) | Cambiar estado de cita | |
+| [CU13](CU15) | Guardar información de las citas en el historial de clientes | |
+| [CU14](CU16) | Eliminar información de citas | |
+| [CU15](CU17) | Asignar cliente de sala a un empleado | |
+| [CU16](CU18) | Realizar reporte de servicio más usado | |
+| [CU17](CU19) | Realizar reporte de tiempo promedio de atención | |
+| [CU18](CU20) | Realizar reporte de empleado con más clientes atendidos | |
+| [CU19](CU21) | Realizar reporte de empleado con menos clientes atendidos | |
