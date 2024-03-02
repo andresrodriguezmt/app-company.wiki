@@ -6,7 +6,7 @@
 | Autor | Andres Felipe Rodriguez Ramirez - 01 / 03 / 2024 |
 | Nombre | Eliminar fechas que ya ocurrieron de la disponibilidad de empleados| 
 | Descripción | Al momento que las citas ya han sucedido, las fechas y las horas que fueron almacenadas en la disponibilidad de los empleados anteriormente, quedarán en desuso, por lo mismo, la memoria de la base de datos de esa entidad se llenará diariamente, quedando con datos que no tienen un nuevo uso, dando en un futuro problemas de velocidad para el acceso a la información almacenada en la misma, por lo cual, esas fechas serán eliminadas de la disponibilidad de empleados, cabe recalcar que esta eliminación seguirá este proceso, verificación con el sistema al finalizar el día si esa fecha y hora asociada a esa jornada laboral ya sucedio, si es correcta esta condición, la información que se encuentra relacionada con esa misma sera eliminada, de lo contrario seguira igual hasta que cumpla esa condición, dajandonos al final de día la base de datos con solo los registros de disponibilidad de los días siguientes|
-| Datos salida | fecha (dia / mes / año) y hora (hora / minuto / segundo) del sistema, fecha y hora almacenadas en disponibilidad de empleados| 
+| Datos entrada | fecha (dia / mes / año) y hora (hora / minuto / segundo) del sistema, fecha y hora almacenadas en disponibilidad de empleados| 
 | Datos salida | N/A | 
 | Actor | Sistema |
 | Requerimiento base | RQ-02 | 
