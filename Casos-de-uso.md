@@ -5,7 +5,7 @@
 | [CU01](CU01-Agendar-citas-de-los-clientes) | Agendar citas de los clientes| |
 | [CU02](CU02-Realizar-restricción-de-tiempo-de-1-hora-anticipada-en-agendamiento) | Realizar restricción de tiempo de 1 hora anticipada en agendamiento | |
 | [CU03](CU03) | Crear disponibilidad de los empleados | |
-| [CU04](CU04) | Eliminar fechas y horas de la disponibilidad | |
+| [CU04](CU04-Eliminar-fechas-y-de-la-disponibilidad) | Eliminar fechas y horas de la disponibilidad | |
 | [CU05](CU07) | Enviar correo electrónico al cliente| |
 | [CU06](CU08) | Cerrar cita al momento de finalizar atención | |
 | [CU07](CU09) | Cerrar automáticamente una cita | |
