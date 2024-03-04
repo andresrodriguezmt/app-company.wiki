@@ -7,7 +7,7 @@
 | [CU03](CU03) | Crear disponibilidad de los empleados | |
 | [CU04](CU04-Eliminar-fechas-que-ya-ocurrieron-de-la-disponibilidad-de-empleados) | Eliminar fechas que ya ocurrieron de la disponibilidad de empleados | |
 | [CU05](CU05) | Enviar correo electrónico al cliente| |
-| [CU06](CU06-Cerrar-cita-al-momento-de-finalizar-atención) | Cerrar cita al momento de finalizar atención  | |
+| [CU06](CU06-Cerrar-cita-al-momento-de-finalizar-la-atención) | Cerrar cita al momento de finalizar atención  | |
 | [CU07](CU07) | Cerrar automáticamente una cita | |
 | [CU08](CU8) | Realizar un llamado en sala al cliente | |
 | [CU09](CU09-Enviar-correo-electrónico-de-advertencia-al-cliente) | Enviar correo electrónico de advertencia al cliente | |
