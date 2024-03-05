@@ -26,7 +26,6 @@
 | 4. Hace click en el botón de enviar formulario|  |
 | | 5. Verifica que ningún campo del formulario este vacío| 
 | | 6. Realiza el almacenamiento de datos en la base de datos del programa| 
-|
 
 
 ##  Excepciones
