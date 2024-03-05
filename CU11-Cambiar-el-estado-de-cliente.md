@@ -4,13 +4,13 @@
 | Campo | Información |
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
-| Nombre |  |
-| Descripción |  |
-| Datos entrada |  |
-| Datos salida |  |
-| Actor |  |
-| Requerimiento base | RQ-05 |
-| Precondiciones |  |
+| Nombre | Cambiar el estado de cliente. |
+| Descripción | El sistema realizara 4 cambios de estado para la entidad cliente dentro del programa, donde el realizará y permitirá cambiar el estado de empleado en espera, atendiendo, atendido y no asistió, a cada uno de los 4 mencionados anteriormente, pudiendo de esta forma cambiar los diferentes estados según la situación lo requiera. |
+| Datos entrada | N/A |
+| Datos salida | Estado del cliente. |
+| Actor | Sistema |
+| Requerimiento base | RQ-06 |
+| Precondiciones | N/A |
 | Postcondiciones | N/A |
 | Mockup | N/A |
 
@@ -18,7 +18,7 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-| 1.   | 
+|   | 1.  | 
 |   | 2.  |
 |   | 3.  |
 
