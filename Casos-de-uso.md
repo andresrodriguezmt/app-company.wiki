@@ -12,7 +12,7 @@
 | [CU08](CU08-Realizar-llamado-en-sala-al-cliente) | Realizar un llamado en sala al cliente | |
 | [CU09](CU09-Enviar-correo-electrónico-de-advertencia-al-cliente) | Enviar correo electrónico de advertencia al cliente | |
 | [CU10](CU10) | Cambiar el estado de empleado | |
-| [CU11](CU11) | Cambiar el estado de cliente | |
+| [CU11](CU11-Cambiar-el-estado-de-cliente) | Cambiar el estado de cliente | |
 | [CU12](CU12) | Cambiar estado de cita | |
 | [CU13](CU13) | Guardar información de las citas en el historial de clientes | |
 | [CU14](CU14) | Eliminar información de citas | |
