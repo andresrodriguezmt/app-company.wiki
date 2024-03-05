@@ -27,5 +27,5 @@
 | Paso | Solución|
 | ------ | ----------- |
 | 1. Al pinchar el botón, falla la conexión a la persistencia  | Generar un mensaje en un popup con el texto "No se tiene conexión con los datos." |
-| 2. El enviar el corereo, rebote por no existir.  | Generar un mensaje popup con el texto "El correo electrónico registrado no existe".  | 
+| 2. El enviar el correo, rebote por no existir.  | Generar un mensaje popup con el texto "El correo electrónico registrado no existe".  | 
 -----------------------
