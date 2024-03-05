@@ -22,8 +22,8 @@
 |---------| -------- |
 | 1. Se dirige al apartado de visualización de citas que faltan por atender|  |
 | 2. Hace click sobre el botón "LLAMADO EN SALA", en el registro correspondiente al siguiente cliente en el número de turno| | 
-| 3. Selecciona de la información de la cita, el número de turno correspondiente al cliente| |
-| 4. Selecciona de la información del empleado, el nombre del cajero y el sitio donde está atendiendo|  |
+| |3. Selecciona de la información de la cita, el número de turno correspondiente al cliente| 
+| | 4. Selecciona de la información del empleado, el nombre del cajero y el sitio donde está atendiendo|  
 | | 5. Muestra en las pantallas de los clientes la información correspondiente al número de turno siguiente que será atendido, nombre del empleado que atenderá la cita y el sitio dentro de la sede donde atenderá al cliente el empleado | 
 
 
