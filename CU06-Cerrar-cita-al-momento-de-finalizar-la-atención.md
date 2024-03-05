@@ -25,7 +25,7 @@
 | | 3. Seleccionamiento de la información perteneciente a la cita para mostrarla en el formulario (numero de la cita, nombre del cliente, .....)|
 | | 4. Realiza el formulario con la información anteriormente seleccionada, con adición de un cuadro para escribir anotaciones y un boton con el texto "terminar cita"|
 |5. Escribe las anotaciones o observaciones de la cita||
-|6. da click sobre el boton terminar cita del formulario de la ventana secundaria | |
+|6. Da click sobre el botón para terminar cita del formulario de la ventana secundaria | |
 | | 5. Verifica que todos los datos esten correctos | 
 | | 6. Realiza el proceso de eliminación, cambiando el estado de empleado a libre, cita a terminada, y cliente a atendido.|
 
@@ -34,4 +34,4 @@
 
 | Paso | Solución |
 | ---------- | ----------- |
-| 6. Al realizar el proceso de seleccion de datos de la entidad cita, ocurre una desconexión abrupta a la base de datos del programa| Generar un mensaje en un pop up el cual mostrara el siguiente mensaje "Ocurrió una desconexión con la bases de datos" |
+| 3. Al realizar el proceso de seleccion de datos de la entidad cita, ocurre una desconexión abrupta a la base de datos del programa| Generar un mensaje en un pop up el cual mostrara el siguiente mensaje "Ocurrió una desconexión con la bases de datos" |
