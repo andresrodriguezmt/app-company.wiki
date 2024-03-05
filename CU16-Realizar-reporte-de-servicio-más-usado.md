@@ -21,14 +21,14 @@
 | Actor | Sistema |
 |---------| -------- |
 |1. Se dirige a la pantalla de reportes||
-|1. Da click sobre el botón "REPORTE SERVICIO MÁS USADO".| |
-| | 2. Realiza la acción correspondiente para encontrar el servicio más usado dentro de la entidad de clientes.| 
-| | 3. Realiza el cálculo para saber la cantidad de veces que se ha realizado ese servicio que más ha sido utilizado.|
-| | 4. Realiza la eliminación del registro de la cita con el estado de terminada de la entidad cita en la base de datos.| 
-
+|2. Da click sobre el botón "REPORTE SERVICIO MÁS USADO".| |
+| | 3. Realiza la acción correspondiente para encontrar el servicio más usado dentro de la entidad de clientes.| 
+| | 4. Realiza el cálculo para saber la cantidad de veces que se ha realizado ese servicio que más ha sido utilizado.|
+| | 5. Selecciona la sede donde  se esta haciendo la acción de conocer el servicio más usado.| 
+|| 6. Muestra la información (Nombre del servicio más utilizado, cantidad de veces utilizado por los clientes, sucursal o sede del banco) en una lista de datos. |
 
 ##  Excepciones
 
 | Paso | Solución |
 | ---------- | ----------- |
-| 4. Al Seleccionar la información de la entidad de citas el registro de la cita, ocurre una desconexión abrupta a la base de datos del programa| Generar un mensaje en un pop up el cual mostrara el siguiente mensaje "Ocurrió una desconexión con la bases de datos" |
+| 3. Al Seleccionar la información del servicio más repetido en la entidad historial de cliente, ocurre una desconexión abrupta a la base de datos del programa| Generar un mensaje en un pop up el cual mostrara el siguiente mensaje "Ocurrió una desconexión con la bases de datos" |
