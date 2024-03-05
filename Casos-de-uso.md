@@ -15,7 +15,7 @@
 | [CU11](CU11-Cambiar-el-estado-de-cliente) | Cambiar el estado de cliente | |
 | [CU12](CU12-Cambiar-el-estado-de-la-cita) | Cambiar el estado de la cita | |
 | [CU13](CU13) | Guardar información de las citas en el historial de clientes | |
-| [CU14](CU14) | Eliminar información de citas | |
+| [CU14](CU14-Eliminar-registro-de-citas) | Eliminar registro de citas | |
 | [CU15](CU15) | Asignar cliente de sala a un empleado | |
 | [CU16](CU16) | Realizar reporte de servicio más usado | |
 | [CU17](CU17) | Realizar reporte de tiempo promedio de atención | |
