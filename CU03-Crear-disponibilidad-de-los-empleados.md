@@ -4,7 +4,7 @@
 | Campo | Información |
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
-| Nombre |  |
+| Nombre | Crear disponibilidad de los empleados. |
 | Descripción |  |
 | Datos entrada |  |
 | Datos salida |  |
