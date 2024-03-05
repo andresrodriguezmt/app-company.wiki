@@ -3,9 +3,9 @@
 
 | Campo | Información |
 | ------ | ----------- |
-| Autor | @Alexander Uribe - 29/02/2024 |
+| Autor | @Alexander Uribe - 05/03/2024 |
 | Nombre | Enviar correo electrónico de advertencia al cliente. |
-| Descripción | Se pinchara el botón de agendamiento de cita y al momento de que se realiza la acción de enviar un correo confirmando la cita ya apartada. El formato del correo es el que se ve a continuación. ![image](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/112587672/732fc320-5d61-47d2-8f59-7c5c19643ea8) |
+| Descripción | Al monumento que se le hace el primer llamado en sala al cliente . |
 | Datos entrada | Nombre cliente, correo, fecha y hora de la cita. |
 | Datos salida | Información consignada en el correo enviado. |
 | Actor | Cliente |
