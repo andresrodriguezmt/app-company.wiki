@@ -18,7 +18,7 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-| 1. Picha el botón de agendar cita  | 
+| 1. Picha el botón de agendar cita.  | 
 |   | 2. Se consulta en la persistencia el agendamiento de la cita. |
 |   | 3. Se envía un correo con el formato de confirmación. |
 
