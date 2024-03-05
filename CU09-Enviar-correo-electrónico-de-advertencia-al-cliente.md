@@ -15,7 +15,7 @@
 | Mockup | N/A |
 
 
-##Flujo
+## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
 | 1. Picha el botón de agendar cita  | 
@@ -23,7 +23,7 @@
 |   | 3. Se envía un correo con el formato de confirmación. |
 
 
-##Excepciones
+## Excepciones
 | Paso | Solución|
 | ------ | ----------- |
 | 1. Al pinchar el botón, falla la conexión a la persistencia  | Generar un mensaje en un popup con el texto "No se tiene conexión con los datos." |
