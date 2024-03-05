@@ -4,8 +4,8 @@
 | Campo | Información |
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
-| Nombre |  |
-| Descripción |  |
+| Nombre | Cerrar automáticamente una cita. |
+| Descripción | Luego de pasados 3 min del primer llamado se cierra la cita automaticamente. Poniendo inasistencia por parte del cliente y aviso de cierre automatico. |
 | Datos entrada |  |
 | Datos salida |  |
 | Actor |  |
