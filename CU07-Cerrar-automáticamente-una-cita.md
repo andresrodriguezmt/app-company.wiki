@@ -5,10 +5,10 @@
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
 | Nombre | Cerrar automáticamente una cita. |
-| Descripción | Luego de pasados 3 min del primer llamado se cierra la cita automáticamente. Poniendo inasistencia por parte del cliente y aviso de cierre automatico. |
-| Datos entrada |  |
-| Datos salida |  |
-| Actor |  |
+| Descripción | Luego de pasados 3 min desde el primer llamado se cierra la cita automáticamente. Poniendo inasistencia por parte del cliente y aviso de cierre automático de la cita. |
+| Datos entrada | Nombre del cliente, nombre del asesor. |
+| Datos salida | N/A |
+| Actor | Sistema |
 | Requerimiento base | RQ-05 |
 | Precondiciones |  |
 | Postcondiciones | N/A |
@@ -18,9 +18,7 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-| 1.   | 
-|   | 2.  |
-|   | 3.  |
+|   | 1. Luego del tiempo limite de espera se cierra la cita automáticamente.  | 
 
 
 ## Excepciones
