@@ -18,6 +18,6 @@
 | [CU14](CU14-Eliminar-registro-de-citas) | Eliminar registro de citas | |
 | [CU15](CU15-Asignar-cliente-de-sala-a-un-empleado) | Asignar cliente de sala a un empleado | |
 | [CU16](CU16-Realizar-reporte-de-servicio-más-usado) | Realizar reporte de servicio más usado | |
-| [CU17](CU17) | Realizar reporte de tiempo promedio de atención | |
+| [CU17](CU17-Realizar-reporte-de-tiempo-promedio-de-atención) | Realizar reporte de tiempo promedio de atención | |
 | [CU18](CU18) | Realizar reporte de empleado con más clientes atendidos | |
 | [CU19](CU19) | Realizar reporte de empleado con menos clientes atendidos | |
