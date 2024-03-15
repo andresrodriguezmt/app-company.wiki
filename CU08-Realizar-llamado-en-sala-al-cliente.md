@@ -12,7 +12,7 @@
 | Requerimiento base | RQ-07 | 
 | Precondiciones | Crear la tabla de visualización de citas para atender por parte de empleados|
 | Postcondiciones| Enviar correo electrónico a cliente en modo de advertencia |
-| Mockup | N/A | 
+| Mockup | ![WhatsApp Image 2024-03-15 at 5 23 20 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/aef98ef1-aa52-4a9f-a58c-18ee57c74412) | 
 
 -----------------------
 
