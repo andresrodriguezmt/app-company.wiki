@@ -12,8 +12,7 @@
 | Requerimiento base | RQ-04 | 
 | Precondiciones | Agendamientos de citas realizados por parte de los clientes Y tabla con las citas agendadas|
 | Postcondiciones| Guardar información en el historial de clientes|
-| Mockup | ![WhatsApp Image 2024-03-15 at 5 26 41 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/efa6034f-9d1e-4427-bf28-26623107e9c3)
-| 
+| Mockup | ![WhatsApp Image 2024-03-15 at 5 15 12 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/166e8166-c0ad-4106-be8c-39114be65a3d)| 
 
 -----------------------
 
