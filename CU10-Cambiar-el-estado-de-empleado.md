@@ -6,6 +6,7 @@
 | Autor | Andres Felipe Rodriguez Ramirez - 04 / 03 / 2024 |
 | Nombre | Cambiar el estado de empleado | 
 | Descripción | El sistema realizara 3 cambios de estado para la entidad empleado dentro del programa, donde el mismo realizará y permitirá cambiar el estado de empleado de libre, en espera y ocupado a cada uno de los 3 anteriormente mencionado, siendo de esa forma cambiar el estado de libre a en espera, de en espera a ocupado, de en espera a libre y de ocupado a libre|
+| Datos entrada | estado actual del empleado| 
 | Datos salida | estado cambiado del empleado| 
 | Actor | Sistema |
 | Requerimiento base | RQ-05 | 
