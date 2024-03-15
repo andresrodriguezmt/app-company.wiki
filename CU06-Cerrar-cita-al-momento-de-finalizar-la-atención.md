@@ -10,7 +10,7 @@
 | Datos salida | lista de datos con el número de la cita, nombre del cliente, nombre del empleado, servicio de la cita, sucursal del banco, observaciones del empleado, fecha (día / mes / año) y hora (hora / minuto / segundo) de la cita| 
 | Actor | Empleado |
 | Requerimiento base | RQ-04 | 
-| Precondiciones | Agendamientos de citas realizados por parte de los clientes |
+| Precondiciones | Agendamientos de citas realizados por parte de los clientes Y tabla con las citas agendadas|
 | Postcondiciones| Guardar información en el historial de clientes|
 | Mockup | N/A | 
 
