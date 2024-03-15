@@ -12,7 +12,8 @@
 | Requerimiento base | RQ-02 | 
 | Precondiciones | Crear la disponibilidad de los empleados |
 | Postcondiciones| N/A |
-| Mockup | ![WhatsApp Image 2024-03-15 at 5 15 11 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/81fd6894-7ad4-4bfd-82a1-63d1ad8319b5) | 
+| Mockup | ![WhatsApp Image 2024-03-15 at 5 15 12 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/166e8166-c0ad-4106-be8c-39114be65a3d) | 
+
 
 
 -----------------------
