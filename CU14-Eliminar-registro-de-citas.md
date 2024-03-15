@@ -12,7 +12,7 @@
 | Requerimiento base | RQ-06 | 
 | Precondiciones | Cerrar cita por parte del empleado, Almacenar citas en el historial de cliente.|
 | Postcondiciones| N / A|
-| Mockup | N/A | 
+| Mockup |  ![WhatsApp Image 2024-03-15 at 5 26 41 PM](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/efa6034f-9d1e-4427-bf28-26623107e9c3)  | 
 
 -----------------------
 
