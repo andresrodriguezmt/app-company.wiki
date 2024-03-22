@@ -16,3 +16,9 @@
 |RQ-14| Realizar la visualización de las citas que fueron agendadas por parte de los clientes previamente al empleado a cargo de dicho servicio, esta visualización permitirá observar la siguiente información, número de turno de la cita, nombre del cliente, nombre del servicio solicitado, un apartado para realizar un llamado en sala al cliente y otro para poder terminar la cita por parte del empleado.  | @Empleado | Vinni |
 |RQ-15| Realizar un apartado de autenticación de usuarios, donde tanto para los clientes como para los empleados se verifique si su correo electrónico y su contraseña se encuentran registrados dentro de la base de datos del sistema. Cuando sea verídica la información y se confirme su registro, permitirá al usuario la entrada a su correspondiente página, ya sea para el cliente o para el empleado. Cuando no sea verídica la información por medio de un mensaje en pantalla, se le mostrará el siguiente mensaje: "Correo electrónico o contraseña incorrectas, por favor intente nuevamente" | @Cliente | Vinni|
 |RQ-16| Realizar la visualización del historial de clientes, en donde reposan todas aquellas citas que su estado se encuentra como “Terminado”, esta visualización permitirá observar la siguiente información, el número de la cita, el nombre del cliente, el nombre del cajero que lo atendió, el servicio que solicitó, la sede donde se presentó la cita, descripción por parte del cajero de lo que sucedió durante la atención al cliente y la fecha con día y hora en la cual la cita sucedió o tomó lugar.  | @Empleado | Vinni |
+
+---------
+
+#### Acta de casos de uso 
+
+Link: https://drive.google.com/file/d/15s7KpQLbLxh0_SPDE6arfsO8InK2NJgZ/view?usp=drive_link
