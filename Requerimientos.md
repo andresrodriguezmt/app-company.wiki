@@ -19,6 +19,6 @@
 
 ---------
 
-#### Acta de casos de uso 
+#### Acta de requerimientos 
 
-Link: https://drive.google.com/file/d/15s7KpQLbLxh0_SPDE6arfsO8InK2NJgZ/view?usp=drive_link
+Link: https://drive.google.com/file/d/1VDq6QBN09_iJ6ZoVKrzwaFo7_jUqunB9/view?usp=drive_link
