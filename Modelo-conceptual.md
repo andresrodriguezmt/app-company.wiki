@@ -1,6 +1,5 @@
 ## Andres Ramirez 
-
-![Clase UML](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/e741408e-39b9-48ce-b031-588253cfb2ec)
+![Clase UML (1)](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/9cb9a644-0650-40cd-97fe-8c8aac490517)
 
 ## Alexander Uribe 
 
