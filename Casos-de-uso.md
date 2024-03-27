@@ -21,3 +21,6 @@
 | [CU17](CU17-Realizar-reporte-de-tiempo-promedio-de-atención) | Realizar reporte de tiempo promedio de atención | |
 | [CU18](CU18-Realizar-reporte-de-empleado-con-más-clientes-atendidos) | Realizar reporte de empleado con más clientes atendidos | |
 | [CU19](CU19-Realizar-reporte-de-empleado-con-menos-clientes-atendidos) | Realizar reporte de empleado con menos clientes atendidos | |
+| [CU20](CU20-Ingresar-información-a-la-base-de-datos) | Ingresar información a la base de datos  | |
+| [CU21](CU21-Realizar-visualización-de-citas-agendadas) | Realizar visualización de citas agendadas | |
+| [CU22](CU22-Realizar-visualización-de-citas-agendadas) | Realizar visualización de citas agendadas| |
