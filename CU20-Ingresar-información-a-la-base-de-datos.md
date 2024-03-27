@@ -12,7 +12,7 @@
 | Requerimiento base | RQ-20 |
 | Precondiciones | N/A|
 | Postcondiciones | N/A |
-| Mockup | |
+| Mockup | N/A |
 
 
 ## Flujo
