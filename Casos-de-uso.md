@@ -23,4 +23,4 @@
 | [CU19](CU19-Realizar-reporte-de-empleado-con-menos-clientes-atendidos) | Realizar reporte de empleado con menos clientes atendidos | |
 | [CU20](CU20-Ingresar-información-a-la-base-de-datos) | Ingresar información a la base de datos  | |
 | [CU21](CU21-Realizar-visualización-de-citas-agendadas) | Realizar visualización de citas agendadas | |
-| [CU22](CU22-Realizar-visualización-de-citas-agendadas) | Realizar visualización de citas agendadas| |
+| [CU22](CU22-Realizar-apartado-de-autenticación-para-usuarios) | Realizar apartado de autenticación para usuarios| |
