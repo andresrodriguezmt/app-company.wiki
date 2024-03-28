@@ -10,7 +10,7 @@
 | Datos salida | El empleado que menos clientes atendio. |
 | Actor | Administrador |
 | Requerimiento base | RQ-05 |
-| Precondiciones | Haber terminado la cita por parte del cajero y que el cliente se haya presentado. |
+| Precondiciones | Haber terminado la cita por parte del empleado y que el cliente se haya presentado. |
 | Postcondiciones | N/A |
 | Mockup | N/A |
 
@@ -18,7 +18,7 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-| 1.   | 
+|   | 1. Verifica que cada empleado haya terminado la atencion a los clientes que se presentaron para hacer un recuento de cuantos clientes fuenron atendidos por cada empleado.| 
 |   | 2.  |
 |   | 3.  |
 
