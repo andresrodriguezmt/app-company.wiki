@@ -5,13 +5,13 @@
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
 | Nombre | Realizar reporte de empleado con menos clientes atendidos. |
-| Descripción | Luego de terminar cada atención al cliente por parte del empleado, el sistema recopilara datos como (Nombre empleado, clientes atendidos) para posteriormente tener el calculo inmediato de el empleado que menos clientes atendio y posteriormente poder generar un reporte por día, mes o año de cada uno de los empleados según corresponda. Estas opciones para generar dicho reporte estarán consultadas en un formulario para luego visualizar dicho reporte pinchando un botón. |
+| Descripción | Luego de terminar cada atención al cliente por parte del empleado, el sistema recopilara datos como (Nombre empleado, clientes atendidos) para posteriormente tener el calculo inmediato de el empleado que menos clientes atendio y generar un reporte por día, mes o año de cada uno de los empleados según corresponda. Estas opciones para generar dicho reporte estarán consultadas en un formulario para luego visualizar dicho reporte pinchando un botón. |
 | Datos entrada | Nonbre empleado, clientes atendidos. |
 | Datos salida | El empleado que menos clientes atendio. |
 | Actor | Administrador |
 | Requerimiento base | RQ-05 |
 | Precondiciones | Haber terminado la cita por parte del empleado y que el cliente se haya presentado. |
-| Postcondiciones | N/A |
+| Postcondiciones | Que haya como minimo un recuento de clientes atendidos por cada empleado. |
 | Mockup | N/A |
 
 
