@@ -20,12 +20,13 @@
 | ------ | ----------- |
 |   | 1. Verifica que cada empleado haya terminado la atencion a los clientes que le fueron asignados y se presentaron, para hacer un recuento de cuantos clientes fueron atendidos por cada empleado.| 
 |   | 2.  Identifica el empleado que menos clientes atendió.|
-| 3. Solicita por medio de un botón, generar un reporte diario, mensual|
+| 3. Solicita mediante un botón, generar un reporte diario, mensual o anual según corresponda.|
+|   | 4.  Genera una tabla en dónde aparece el nombre del empleado que menos clientes atendió y la cantidad de clientes atendidos.|
 
 
 ## Excepciones
 | Paso | Solución|
 | ------ | ----------- |
-| 1. Al hacer el llamado, falla la conexión a la persistencia  | Generar un mensaje en un popup con el texto "No se tiene conexión con los datos." |
-| 2.   |   | 
+| 1. Al hacer el llamado, falla la conexión a la persistencia.  | Generar un mensaje en un popup con el texto "No se tiene conexión con los datos." |
+| 2. Al dar click en el botón y no haya ningún recuento de clientes atendidos. |   Generar un mensaje en un popup con el texto "Aún no hay recuento de clientes atendidos."| 
 -----------------------
