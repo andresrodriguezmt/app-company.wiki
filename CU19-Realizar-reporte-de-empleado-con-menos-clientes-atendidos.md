@@ -21,7 +21,7 @@
 |   | 1. Verifica que cada empleado haya terminado la atencion a los clientes que le fueron asignados y se presentaron, para hacer un recuento de cuantos clientes fueron atendidos por cada empleado.| 
 |   | 2.  Identifica el empleado que menos clientes atendió.|
 | 3. Solicita mediante un botón, generar un reporte diario, mensual o anual según corresponda.|
-|   | 4.  Genera una tabla en dónde aparece el nombre del empleado que menos clientes atendió y la cantidad de clientes atendidos.|
+|   | 4.  Genera una tabla en dónde aparece el nombre del empleado que menos clientes atendió y la cantidad de clientes atendidos. Tendrá la opción de filtrar el reporte por día, mes y año según corresponda. |
 
 
 ## Excepciones
