@@ -18,9 +18,9 @@
 ## Flujo
 | Actor | Sistema |
 | ------ | ----------- |
-|   | 1. Verifica que cada empleado haya terminado la atencion a los clientes que se presentaron para hacer un recuento de cuantos clientes fuenron atendidos por cada empleado.| 
-|   | 2.  |
-|   | 3.  |
+|   | 1. Verifica que cada empleado haya terminado la atencion a los clientes que le fueron asignados y se presentaron, para hacer un recuento de cuantos clientes fueron atendidos por cada empleado.| 
+|   | 2.  Identifica el empleado que menos clientes atendió.|
+| 3. Solicita por medio de un botón, generar un reporte diario, mensual|
 
 
 ## Excepciones
