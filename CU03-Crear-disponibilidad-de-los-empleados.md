@@ -5,7 +5,7 @@
 | ------ | ----------- |
 | Autor | @Alexander Uribe - 05/03/2024 |
 | Nombre | Crear disponibilidad de los empleados. |
-| Descripción |  |
+| Descripción | En el momento en que el empleado termina de atender a un cliente se debe revisar que no haya ninguno en espera para podele asignar una disponibilidad activa o inactiva cuando no hay clientes en espera. |
 | Datos entrada |  |
 | Datos salida |  |
 | Actor |  |
