@@ -5,4 +5,4 @@
 ![image](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/112587672/04df9339-2c8e-4d19-9d70-edb0de843f0c)
 
 ## Versión 3
-![Diagrama en blanco (1)](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/481fea61-9b33-4d8b-86b6-f9f14e202124)
+![Diagrama en blanco](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/0e2e884d-da0a-46eb-a003-7df0e0c8fde4)
