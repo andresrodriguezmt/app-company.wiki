@@ -5,11 +5,6 @@
 
 ---------
 
-#### Flujo de trabajo
-
-* [Generalidades del repositorio](Generalidades-del-repositorio)
----------
-
 #### Análisis
 
 * [Requerimientos](Requerimientos)
@@ -24,4 +19,9 @@
 * [Diagrama de secuencia](Diagrama-de-secuencia) 
 * [Diagrama entidad - relación](Diagrama-entidad-relación)
 
+---------
+
+#### Flujo de trabajo
+
+* [Generalidades del repositorio](Generalidades-del-repositorio)
 ---------
