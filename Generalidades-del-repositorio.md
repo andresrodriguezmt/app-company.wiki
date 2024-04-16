@@ -36,6 +36,9 @@
 | feature / FUNC21 | Rama feature, la cual contendrá la implementación del caso de uso. |
 | feature / FUNC22 | Rama feature, la cual contendrá la implementación del caso de uso. |
 
+
+#### Flujo de trabajo : Gitflow
+
 ![Captura de pantalla 2024-04-01 172906](https://github.com/andresrodriguezmt/proyectoIngSoft1-G15/assets/91474146/8704b39f-f492-4b71-89ad-ad98bf98b678)
 
 ## Acuerdos
