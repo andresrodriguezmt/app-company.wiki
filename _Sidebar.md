@@ -7,7 +7,7 @@
 
 #### Flujo de trabajo
 
-*[Generalidades del repositorio](Generalidades-del-repositorio)
+* [Generalidades del repositorio](Generalidades-del-repositorio)
 ---------
 
 #### Análisis
