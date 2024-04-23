@@ -15,26 +15,6 @@
 | develop | Rama donde se integran los cambios realizados en cada feature por los desarrolladores del equipo.|
 | feature / FUNC01 | Rama feature, la cual contendrá la implementación del caso de uso. | 
 | feature / FUNC02 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC03 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC04 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC05 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC06 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC07 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC08 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC09 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC10 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC11 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC12 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC13 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC14 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC15 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC16 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC17 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC18 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC19 | Rama feature, la cual contendrá la implementación del caso de uso. | 
-| feature / FUNC20 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC21 | Rama feature, la cual contendrá la implementación del caso de uso. |
-| feature / FUNC22 | Rama feature, la cual contendrá la implementación del caso de uso. |
 
 
 #### Flujo de trabajo : Gitflow
