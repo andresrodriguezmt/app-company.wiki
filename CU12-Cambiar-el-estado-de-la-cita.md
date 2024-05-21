@@ -5,7 +5,7 @@
 | ------ | ----------- |
 | Autor | Andres Felipe Rodriguez Ramirez - 05 / 03 / 2024 |
 | Nombre | Cambiar el estado de la cita | 
-| Descripción | El sistema realizara 3 cambios de estado para la entidad cita dentro del programa, donde el mismo realizará y permitirá cambiar el estado de la cita de activa, terminada y inasistencia de cliente a cada algunos de los 3 anteriormente mencionado, realizándose de esa forma lo siguiente: cambiar el estado de activa a terminada, y de activa a inasistencia de cliente. |
+| Descripción | El sistema realizara 4 cambios de estado para la entidad cita dentro del programa, donde el mismo realizará y permitirá cambiar el estado de la cita de activa, en espera, terminada y inasistencia de cliente a cada algunos de los 3 anteriormente mencionado, realizándose de esa forma lo siguiente: cambiar el estado de activa a terminada, y de activa a inasistencia de cliente. |
 | Datos salida | estado cambiado de la cita (activa, terminada, inasistencia de cliente) | 
 | Actor | Sistema |
 | Requerimiento base | RQ-04 | 
